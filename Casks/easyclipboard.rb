@@ -1,6 +1,6 @@
 cask "easyclipboard" do
-  version "2.0.5"
-  sha256 "84d83341f4bbb93978c897ef8981550b55382ff6b62fb60fc0dd23bd8f31d659"
+  version "2.0.6"
+  sha256 "e30e7101ff90f013da1b875157a5e273463301ae785762dada88260c8d69ecad"
 
   url "https://easyclipboard.app/download/EasyClipboard.dmg"
   name "EasyClipboard"
